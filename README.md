@@ -17,7 +17,7 @@ Technical Skills
 - **CAD & Design:** AutoCAD, SolidWorks
 - **Data Analysis:** Microsoft Excel
 
-## Areas of Interest
+**Areas of Interest**
 
 - Biomedical instrumentation
 - Medical device design
