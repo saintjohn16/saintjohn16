@@ -20,6 +20,8 @@ Technical Skills
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-E31937?style=for-the-badge&logo=solidworks&logoColor=white)
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+
 Areas of Interest
 
 - Biomedical instrumentation
