@@ -24,7 +24,7 @@ Additional Skills Under Development
 
 Engineering Projects
 
-01 | ECG Signal Processing Using MATLAB
+**01 | ECG Signal Processing Using MATLAB**
 
 Developed a synthetic ECG signal processing system using Gaussian mathematical modelling, Butterworth digital filtering and R-peak detection.
 
@@ -44,7 +44,7 @@ Technologies: MATLAB, Signal Processing Toolbox, Digital Signal Processing and N
 
 ---
 
-02 | Human Heart Rate Analysis Using Python
+**02 | Human Heart Rate Analysis Using Python**
 
 Developed a Python-based program to analyse sample heart rate measurements using statistical methods and graphical visualisation.
 
@@ -78,8 +78,20 @@ I aim to develop strong technical and practical engineering capabilities, gain i
 
 I am interested in opportunities that allow me to apply my engineering knowledge, develop new technical skills and collaborate with multidisciplinary teams.
 
-Connect With Me
+### 3. Biomedical Vital Signs Analysis**
 
+Tools: Google Sheets, Excel (.xlsx), Statistical Analysis
+
+- Analysed 100 synthetic patient records across six vital sign measurements.
+- Implemented data quality validation, achieving 100% data completeness.
+- Calculated descriptive statistics and performed single- and multiple-condition screening.
+- Developed a dashboard featuring six key indicators and threshold analysis.
+
+[View Project](https://github.com/saintjohn16/biomedical-vital-signs-analysis)
+
+![Vital Signs Dashboard](https://raw.githubusercontent.com/saintjohn16/biomedical-vital-signs-analysis/main/dashboard.png)
+
+Connect With Me
 - GitHub: [saintjohn16](https://github.com/saintjohn16)
 
   
