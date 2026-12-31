@@ -2,7 +2,7 @@
 Hello,
 I'm Kuir Mading
 
-Second-Year Biomedical Engineering Student**
+Second-Year Biomedical Engineering Student
 
 Welcome to my engineering portfolio!
 
