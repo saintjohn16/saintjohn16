@@ -78,7 +78,7 @@ I aim to develop strong technical and practical engineering capabilities, gain i
 
 I am interested in opportunities that allow me to apply my engineering knowledge, develop new technical skills and collaborate with multidisciplinary teams.
 
-### 3. Biomedical Vital Signs Analysis**
+### 3. Biomedical Vital Signs Analysis
 
 Tools: Google Sheets, Excel (.xlsx), Statistical Analysis
 
