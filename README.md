@@ -40,6 +40,24 @@ Career Goals
 
 My goal is to develop strong technical and practical engineering capabilities, gain industry experience through internships and co-op opportunities, and contribute to innovative technologies that improve healthcare and human well-being.
 
+ECG Signal Processing Using MATLAB
+
+Developed a synthetic ECG signal processing system
+using mathematical modelling, Butterworth digital
+filtering and R-peak detection.
+
+Key achievements:
+- Processed 5,000 simulated ECG samples.
+- Detected all 10 simulated heartbeats.
+- Estimated heart rate at 60.01 BPM.
+- Reduced signal reconstruction error by 77.75%
+  through filter optimisation.
+
+Technologies: MATLAB, Signal Processing Toolbox,
+Digital Signal Processing and Numerical Analysis.
+
+[View Project Repository](https://github.com/saintjohn16/ecg-signal-processing)
+
 Connect With Me
 
 - GitHub: saintjohn16
