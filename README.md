@@ -56,6 +56,7 @@ Key achievements:
 - Developed and tested Python code using Google Colab.
 
 Technologies: Python, NumPy, Matplotlib, Google Colab and Statistical Analysis.
+![Heart Rate Analysis](https://raw.githubusercontent.com/saintjohn16/heart-rate-analysis/main/heart_rate_graph.png)
 
 [View Project Repository](https://github.com/saintjohn16/heart-rate-analysis)
 
