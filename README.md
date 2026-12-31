@@ -8,20 +8,19 @@ Welcome to my engineering portfolio!
 
 I am a Biomedical Engineering student interested in the intersection of engineering, technology and healthcare. I am developing practical skills in programming, mathematical modelling, computer-aided design and computational problem-solving, with the aim of addressing real-world engineering challenges in healthcare and medicine.
 
-Technical Skills
+## Technical Skills
 
 Demonstrated Through Projects
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
+- Python — Numerical analysis and data visualisation
+- MATLAB — Biomedical signal processing and digital filtering
+- Google Sheets — Statistical analysis, data validation and dashboard development
+- Spreadsheet analysis and Excel-format reporting
 
 Additional Skills Under Development
-
-![AutoCAD](https://img.shields.io/badge/AutoCAD-red?style=for-the-badge&logo=autodesk&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E31937?style=for-the-badge&logo=solidworks&logoColor=white)
-![Onshape](https://img.shields.io/badge/Onshape-00A651?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
+- AutoCAD
+- SolidWorks
+- Onshape
+- Microsoft Excel
 Engineering Projects
 
 **01 | ECG Signal Processing Using MATLAB**
