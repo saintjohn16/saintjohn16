@@ -1,66 +1,85 @@
- Hi there 
- Hello, I'm Kuir Mading.
 
-Biomedical Engineering Student
-Year of study: Second year
+# Hello, I'm Kuir Mading
+
+**Second-Year Biomedical Engineering Student**
 
 Welcome to my engineering portfolio!
 
-I'm a second-year Biomedical Engineering student passionate about the intersection of engineering, technology and healthcare.
+I am a Biomedical Engineering student interested in the intersection of engineering, technology and healthcare. I am developing practical skills in programming, mathematical modelling, computer-aided design and computational problem-solving, with the aim of addressing real-world engineering challenges in healthcare and medicine.
 
-I'm developing my technical skills in programming, mathematical modelling, computer-aided design and computational problem-solving, with the goal of applying engineering principles to real-world challenges in healthcare and medicine.
+## Technical Skills
 
-Technical Skills
+### Demonstrated Through Projects
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
 ![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
 
+### Additional Skills Under Development
+
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-red?style=for-the-badge&logo=autodesk&logoColor=white)
-
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-E31937?style=for-the-badge&logo=solidworks&logoColor=white)
-
+![Onshape](https://img.shields.io/badge/Onshape-00A651?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
+## Engineering Projects
 
-Areas of Interest
+### 01 | ECG Signal Processing Using MATLAB
+
+Developed a synthetic ECG signal processing system using Gaussian mathematical modelling, Butterworth digital filtering and R-peak detection.
+
+**Key achievements:**
+
+- Processed 5,000 simulated ECG samples.
+- Detected all 10 simulated heartbeats.
+- Estimated heart rate at 60.01 BPM against a reference of 60 BPM.
+- Reduced signal reconstruction RMSE by 77.75% through filter optimisation.
+- Evaluated and compared alternative digital filtering approaches.
+
+**Technologies:** MATLAB, Signal Processing Toolbox, Digital Signal Processing and Numerical Analysis.
+
+![ECG R-Peak Detection](https://raw.githubusercontent.com/saintjohn16/ecg-signal-processing/main/r_peak_detection.png)
+
+[View Project Repository](https://github.com/saintjohn16/ecg-signal-processing)
+
+---
+
+### 02 | Human Heart Rate Analysis Using Python
+
+Developed a Python-based program to analyse sample heart rate measurements using statistical methods and graphical visualisation.
+
+**Key achievements:**
+
+- Calculated mean, minimum and maximum heart rates.
+- Evaluated variability using standard deviation.
+- Generated graphical representations of heart rate measurements.
+- Developed and tested Python code using Google Colab.
+
+**Technologies:** Python, NumPy, Matplotlib, Google Colab and Statistical Analysis.
+
+[View Project Repository](https://github.com/saintjohn16/heart-rate-analysis)
+
+---
+
+## Areas of Interest
 
 - Biomedical instrumentation
 - Medical device design
 - Biomechanics
+- Biomedical signal processing
 - Healthcare technology
 - Engineering modelling and simulation
 - Computational problem-solving
 
-Engineering Projects
+## Career Goals
 
-My engineering projects will be documented here as I develop my technical knowledge and practical experience.
+I aim to develop strong technical and practical engineering capabilities, gain industry experience through internships and co-op opportunities, and contribute to innovative technologies that improve healthcare and human well-being.
 
-Career Goals
+I am interested in opportunities that allow me to apply my engineering knowledge, develop new technical skills and collaborate with multidisciplinary teams.
 
-My goal is to develop strong technical and practical engineering capabilities, gain industry experience through internships and co-op opportunities, and contribute to innovative technologies that improve healthcare and human well-being.
+## Connect With Me
 
-ECG Signal Processing Using MATLAB
+- GitHub: [saintjohn16](https://github.com/saintjohn16)
 
-Developed a synthetic ECG signal processing system
-using mathematical modelling, Butterworth digital
-filtering and R-peak detection.
-
-Key achievements:
-- Processed 5,000 simulated ECG samples.
-- Detected all 10 simulated heartbeats.
-- Estimated heart rate at 60.01 BPM.
-- Reduced signal reconstruction error by 77.75%
-  through filter optimisation.
-
-Technologies: MATLAB, Signal Processing Toolbox,
-Digital Signal Processing and Numerical Analysis.
-
-[View Project Repository](https://github.com/saintjohn16/ecg-signal-processing)
-
-Connect With Me
-
-- GitHub: saintjohn16
   
 
 
